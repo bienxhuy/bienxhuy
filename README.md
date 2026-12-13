@@ -31,6 +31,3 @@ My name is **Bien Xuan Huy**, or **Delux**. I'm just a normal developer interest
   <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=bienxhuy&repo=snake-game&description_lines_count=2&theme=radical" />
 </a>
 
-<a href="https://github.com/bienxhuy/work-place/">
-  <img align="center" src="https://github-stats-extended.vercel.app/api/pin/?username=bienxhuy&repo=work-place&description_lines_count=2&theme=dark" />
-</a>
